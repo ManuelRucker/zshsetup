@@ -48,10 +48,6 @@ main() {
     check_env_vars
     check_dependencies
 
-    if [ -f "$HOME/.vimrc" ]; then
-       unlink "$HOME/.vimrc"
-    fi
-    ln -s "$(pwd)/.vimrc" "$HOME/.vimrc"
     if [ -f "$HOME/.zshrc" ]; then
        unlink "$HOME/.zshrc"
     fi
