@@ -7,6 +7,7 @@ alias ll='ls -lah'
 alias ..='cd ..'
 alias c='clear'
 alias update='sudo apt update && sudo apt upgrade'
+alias rzi='find . -name "*Zone.Identifier" -type f -delete'
 
 # Prompt
 autoload -Uz vcs_info
